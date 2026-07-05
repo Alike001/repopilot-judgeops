@@ -14,6 +14,8 @@ The product is useful beyond this hackathon. Every AI-agent team, OSS maintainer
 
 ## Judge Q&A
 
+**Demo video:** https://youtu.be/ACcinaWlI5o
+
 **Why is this original?**  
 Most teams build an agent for an external workflow. RepoPilot builds an agent for the new reality of AI-judged software delivery.
 

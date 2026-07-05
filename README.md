@@ -8,6 +8,8 @@ RepoPilot audits a public repository before submission, runs reproducibility che
 
 Production: https://repopilot-judgeops.vercel.app
 
+Video demo: https://youtu.be/ACcinaWlI5o
+
 ## Problem
 
 AI hackathon judges do not browse like humans. They clone repositories, inspect README quality, scan file structure, look for tests and env examples, verify demo links, and punish weak delivery. Builders need a pre-submission agent that finds those issues first.
@@ -85,6 +87,7 @@ Demo mode works without paid API keys. `OPENAI_API_KEY`, `GITHUB_TOKEN`, `DATABA
 ## Demo
 
 Live demo: https://repopilot-judgeops.vercel.app
+Video demo: https://youtu.be/ACcinaWlI5o
 
 1. Open `/dashboard`.
 2. Click `Run demo audit`.

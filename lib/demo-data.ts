@@ -40,6 +40,6 @@ export const notifications: NotificationItem[] = [
 
 export const emptyRunShell: Pick<AuditRun, "projectName" | "teamName" | "branch"> = {
   projectName: "RepoPilot JudgeOps",
-  teamName: "Alike001",
+  teamName: "bravo",
   branch: "main"
 };
