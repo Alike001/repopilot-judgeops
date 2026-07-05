@@ -4,6 +4,10 @@ Autonomous repository readiness agent for AI-judged hackathons.
 
 RepoPilot audits a public repository before submission, runs reproducibility checks, scores it against Jurix-style AI judge rubrics, and produces a judge-ready evidence pack.
 
+## Live Demo
+
+Production: https://repopilot-judgeops.vercel.app
+
 ## Problem
 
 AI hackathon judges do not browse like humans. They clone repositories, inspect README quality, scan file structure, look for tests and env examples, verify demo links, and punish weak delivery. Builders need a pre-submission agent that finds those issues first.
@@ -77,6 +81,8 @@ See `.env.example`.
 Demo mode works without paid API keys. `OPENAI_API_KEY`, `GITHUB_TOKEN`, `DATABASE_URL`, and `REDIS_URL` are reserved for production integrations.
 
 ## Demo
+
+Live demo: https://repopilot-judgeops.vercel.app
 
 1. Open `/dashboard`.
 2. Click `Run demo audit`.
