@@ -65,7 +65,7 @@ export default function HomePage() {
           <div className="mb-5 flex items-center justify-between">
             <div>
               <p className="text-xs font-semibold uppercase tracking-wide text-foreground/50">Active audit</p>
-              <h2 className="mt-1 text-xl font-bold">GrantGuard Agent</h2>
+              <h2 className="mt-1 text-xl font-bold">RepoPilot JudgeOps</h2>
             </div>
             <span className="rounded-full bg-accent/10 px-2 py-1 font-mono text-xs font-semibold text-accent">92/100</span>
           </div>

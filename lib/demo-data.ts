@@ -1,6 +1,7 @@
 import type { AnalyticsPoint, AuditRun, NotificationItem } from "@/lib/types";
+import { defaultRepoUrl } from "@/lib/repo-inspector";
 
-export const sampleRepoUrl = "https://github.com/acme-labs/grantguard-agent";
+export const sampleRepoUrl = defaultRepoUrl;
 
 export const analyticsSeries: AnalyticsPoint[] = [
   { label: "09:00", readiness: 62, reproducibility: 52, delivery: 44 },
@@ -14,7 +15,7 @@ export const notifications: NotificationItem[] = [
   {
     id: "notif-demo-ready",
     title: "Demo run completed",
-    body: "GrantGuard Agent is above the winning threshold with two documentation fixes queued.",
+    body: "RepoPilot JudgeOps is above the winning threshold with two documentation fixes queued.",
     severity: "info",
     timestamp: "2026-07-05T15:42:00.000Z",
     read: false
@@ -38,7 +39,7 @@ export const notifications: NotificationItem[] = [
 ];
 
 export const emptyRunShell: Pick<AuditRun, "projectName" | "teamName" | "branch"> = {
-  projectName: "GrantGuard Agent",
-  teamName: "Acme Labs",
+  projectName: "RepoPilot JudgeOps",
+  teamName: "Alike001",
   branch: "main"
 };

@@ -23,7 +23,7 @@ export function AuditLauncher() {
               event.preventDefault();
               setLoading(true);
               window.setTimeout(() => {
-                window.location.href = "/dashboard/runs/run_jurix_ready_001";
+                window.location.href = `/dashboard/runs/run_jurix_ready_001?repo=${encodeURIComponent(repoUrl)}`;
               }, 650);
             }}
           >

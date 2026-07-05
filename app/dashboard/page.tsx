@@ -6,8 +6,8 @@ import { Badge, Card, Metric } from "@/components/ui";
 import { buildDemoRun } from "@/lib/audit-engine";
 import { notifications } from "@/lib/demo-data";
 
-export default function DashboardPage() {
-  const run = buildDemoRun();
+export default async function DashboardPage() {
+  const run = await buildDemoRun();
 
   return (
     <AppShell>

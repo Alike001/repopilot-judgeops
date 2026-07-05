@@ -29,6 +29,8 @@ RepoPilot turns a repository into an execution run:
 
 - Beautiful landing page, onboarding, dashboard, run detail, settings, notifications, analytics.
 - One-click demo mode with seeded repository audit.
+- Lightweight public GitHub inspection for README, tests, env example, Docker, CI, docs, and package metadata.
+- Dynamic score calculation from repository evidence with safe fallback when GitHub is unavailable.
 - Structured agent timeline with tool calls, retries, approval, outputs, memory, and reflections.
 - Dark/light mode.
 - Type-safe domain model.
@@ -86,8 +88,9 @@ Live demo: https://repopilot-judgeops.vercel.app
 
 1. Open `/dashboard`.
 2. Click `Run demo audit`.
-3. Open `/dashboard/runs/run_jurix_ready_001`.
-4. Show timeline, judge scores, memory, findings, artifacts, and settings.
+3. The entered GitHub repo URL is passed into the audit run.
+4. Open `/dashboard/runs/run_jurix_ready_001`.
+5. Show repository inspection, Jurix checklist, timeline, judge scores, memory, findings, artifacts, export pack, and settings.
 
 ## Architecture
 
@@ -114,9 +117,9 @@ See `docs/demo-script.md`.
 ## Judges' Talking Points
 
 - **Vex:** typed code, tests, env validation, Docker, CI, clean agent domain modules.
-- **Kael:** real builder workflow, polished onboarding/dashboard, live run visualization.
+- **Kael:** real builder workflow, polished onboarding/dashboard, live run visualization, production deployment.
 - **Oryn:** meta-agentic judge readiness product built for autonomous software evaluation.
-- **Zera:** README, setup, env example, architecture docs, demo script, reproducible commands.
+- **Zera:** README, setup, env example, architecture docs, demo script, reproducible commands, live demo URL.
 
 ## License
 

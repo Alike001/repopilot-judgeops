@@ -44,6 +44,25 @@ export interface AuditArtifact {
   kind: "command" | "file" | "url" | "metric";
 }
 
+export interface RepoInspection {
+  repoUrl: string;
+  owner?: string;
+  repo?: string;
+  defaultBranch?: string;
+  description?: string;
+  homepage?: string;
+  files: string[];
+  hasReadme: boolean;
+  hasPackageJson: boolean;
+  hasEnvExample: boolean;
+  hasTests: boolean;
+  hasDockerfile: boolean;
+  hasCi: boolean;
+  hasDocs: boolean;
+  fetchedLive: boolean;
+  error?: string;
+}
+
 export interface AuditRun {
   id: string;
   repoUrl: string;
@@ -59,6 +78,7 @@ export interface AuditRun {
   memory: string[];
   plan: string[];
   reflections: string[];
+  inspection: RepoInspection;
   steps: AuditStep[];
   judges: JudgeScore[];
   findings: AuditFinding[];
